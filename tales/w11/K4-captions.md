@@ -12,7 +12,7 @@ Media: GitHub aiagentlily-ux/utu-media › tales/w11/ · Gemini originals in Dri
 - K4-06 reel: the "real pages of the super-hero story" were not available, so it is built from 4 AI stills and ends on the real sample covers.
 - K4-10 reel: the Baghdad market seek-and-find page is a new AI variant (allowed in the plan), Utu hidden upper right.
 - Not made (need Wissam's filming session with a consenting family, due 10 Jan): K4-02, K4-04, K4-08, K4-12, K4-14. K4-05 needs a real consenting photo + the real preview detail. Scripts are in the proposal doc.
-- Voice-over (required on every video, ElevenLabs only): ElevenLabs runs through Wissam's Chrome, which is not reachable from this cloud run. K4-06 and K4-10 have picture, music and burned-in captions but NO voice-over: not finished, do not post until the clips below are added.
+- Videos (Wissam, 2 Jan): the still-image reels were rejected. Every video is now made from Gemini (Veo) clips in Wissam's Chrome, in the style of Drive › Children's Books · Créas › video 3d › finished versions, then voiced with ElevenLabs. Neither is reachable from a cloud run, so K4-06 and K4-10 below are scene prompts + voice lines, not videos.
 
 ## Carousels (ready)
 
@@ -72,14 +72,18 @@ Files: k4-13-1.jpg, k4-13-2.jpg
 ### K4-02 · Sat 9 Jan · 19:30 (+ K4-02T TikTok 21:00) · NOT MADE: needs the filming session
 ### K4-04 · Sun 10 Jan · 19:30 (+ K4-04T) · NOT MADE: needs the filming session
 
-### K4-06 · Mon 11 Jan · 19:30 (+ K4-06T TikTok 21:00) · 16 s · DRAFT, no voice-over
-File: k4-06.mp4 (+ k4-06-cover.jpg)
+### K4-06 · Mon 11 Jan · 19:30 (+ K4-06T TikTok 21:00) · 16 s · TO MAKE IN GEMINI (the still-image version was rejected 2 Jan)
+Gemini video prompts (gemini.google.com, video, 9:16, one clip each). Add to every prompt: "3D animated family film style, warm cinematic light, Baghdad home with carved wooden shanasheel windows, no dialogue, no text on screen, soft ambient sound only."
+1. (8 s) "Night. Noor, a 9-year-old Iraqi girl with a long black braid tied with an orange bow, in pajamas, lies in bed and slowly pulls her patterned blanket up to her eyes, staring nervously at a dark half-open doorway. Blue moonlight, deep shadows, slow push-in on her wide eyes."
+2. (8 s) "Her mum, pink hijab and beige dress, sits on the edge of the bed and opens a hardcover picture book on Noor's lap. Golden light and sparkles pour out of the pages and chase the shadows out of the room; Noor's face lights up."
+3. (8 s) "Noor, drawn like the hero of the book, flies on a glowing golden trail over night Baghdad: the Tigris reflecting lights, a lit bridge, palm trees, turquoise domes. Then a slow dissolve to Noor asleep and smiling, the book open on her pillow, a warm lamp glowing."
+Edit: 0–5 s clip 1, 5–10 s clip 2, 10–14 s clip 3, 14–16 s end card (sample covers + «اطلب من الموقع · الرابط بالبايو»).
 Voice lines (ElevenLabs «Arafat Almnshid», Eleven v4, one clip each):
 1. 0.0 s [whispers] يخاف من الظلمة؟
-2. 3.3 s [warmly] بس بالقصة…
-3. 7.0 s [excited] هو البطل اللي يضوّي الليل!
-4. 11.3 s [softly] ويقراها ويّاكم كل ليلة.
-5. 13.8 s [warmly] اطلب من الموقع، الرابط بالبايو.
+2. 5.0 s [warmly] بس بالقصة…
+3. 10.0 s [excited] هو البطل اللي يضوّي الليل!
+4. 12.5 s [softly] ويقراها ويّاكم كل ليلة.
+5. 14.2 s [warmly] اطلب من الموقع، الرابط بالبايو.
 Caption:
 يخاف من الظلمة؟ 🌙
 بالقصة هو البطل اللي يضوّي الليل، ويقراها ويّاكم كل ليلة قبل النوم.
@@ -90,16 +94,19 @@ Caption:
 ### K4-08 · Tue 12 Jan · 19:30 (experiment A) · NOT MADE: needs the real first-look reaction
 If no reaction is filmed by 10 Jan: move K4-08/K4-12 to next week (never fake a real reaction with AI).
 
-### K4-10 · Wed 13 Jan · 19:30 (+ K4-10T TikTok 21:00) · 14 s · DRAFT, no voice-over · comment CTA only
-File: k4-10.mp4 (+ k4-10-cover.jpg)
+### K4-10 · Wed 13 Jan · 19:30 (+ K4-10T TikTok 21:00) · 14 s · comment CTA only · TO MAKE IN GEMINI (the still-image version was rejected 2 Jan)
+Same style line added to every prompt.
+1. (8 s) "A busy old Baghdad market street in warm afternoon light: spice pyramids, fabric rolls, copper pots, a tea seller pouring tea, pigeons. Noor, the 9-year-old girl with the long black braid, orange bow and mustard cardigan, walks toward camera holding a paper map, stops, looks left and right, and shrugs at the camera with a puzzled smile."
+2. (8 s) "Slow camera pan up the market's carved wooden shanasheel balconies. Behind one balcony window a tiny round smiling sun character with orange rays and a little brown jacket peeks out, waves, and hides again. Playful, easy to miss."
+Edit: 0–6 s clip 1 with the hook, 6–9 s clip 2 with the countdown ٣ ٢ ١, 9–11.5 s freeze on the sun character with a pink circle, 11.5–14 s end card «اكتبوا بالتعليقات وين شفتوه!».
 Voice lines:
-1. 0.0 s [playful] ابنكم لگيناه… بس أوتو وين؟
-2. 2.8 s [curious] دوّروا عليه زين…
-3. 6.7 s [excited] ثلاثة… اثنين… واحد!
+1. 0.0 s [playful] بنتكم هنا… بس أوتو وين؟
+2. 3.0 s [curious] دوّروا عليه زين…
+3. 6.5 s [excited] ثلاثة… اثنين… واحد!
 4. 9.4 s [laughs] لگيتوه؟
 5. 11.6 s [excited] اكتبوا بالتعليقات وين شفتوه!
 Caption:
-ابنكم هنا… بس أوتو وين؟ 👀
+نور هنا… بس أوتو وين؟ 👀
 دوّروا عليه بالسوگ واكتبوا بالتعليقات وين شفتوه! أوتو يرد على أول واحد يلگاه ☀️
 #أوتو_للحكايات #بغداد #لعبة_للأطفال
 Comment replies: reply as Utu to the first correct answers only («لگيتني! ☀️»), no links in replies.
@@ -108,7 +115,7 @@ Comment replies: reply as Utu to the first correct answers only («لگيتني!
 ### K4-14 · Fri 15 Jan · 19:30 (+ K4-14T) · NOT MADE: needs the filming session
 
 ## ElevenLabs credits for this run
-10 clips, about 190 characters in total (≈190 credits on Eleven v4 at 1 credit per character). The 5 filmed reels will add about 10 more clips (~150 characters) once the footage exists.
+10 voice clips, about 190 characters in total (≈190 credits on Eleven v4 at 1 credit per character). The 5 filmed reels will add about 10 more clips (~150 characters) once the footage exists.
 
 ## Checks done
 No price, no number, no review, no client name in any caption or frame. No «AI-generated» text on any photo, frame or caption (Wissam, 2 Jan). No real child shown. One CTA per post (K4-10: comment only).
