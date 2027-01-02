@@ -1,6 +1,7 @@
 # UTU Tales · week Sat 9 – Fri 15 Jan 2027 · captions, files, voice lines (K4)
 
 Produced Sat 2 Jan 2027 (Content agent, 12:41 run) from Proposal · UTU Tales · week 9 Jan–15 Jan (Board C41, auto-approved 2 Jan 12:41, no park, no comment).
+Caption order (Wissam, 2 Jan): target → solution → CTA (WhatsApp 0777 885 4632 or https://tales.utulab.net) → hashtags.
 Rhythm: 13:00 carousel (IG + FB) · 19:30 reel (IG + FB) · 21:00 same reel uploaded natively to TikTok.
 Not in the Make planner: page utu-tales is not routed yet (Board C9), so these go to Wissam by hand.
 Media: GitHub aiagentlily-ux/utu-media › tales/w11/ · Gemini originals in Drive › AI gen.
@@ -19,17 +20,25 @@ Media: GitHub aiagentlily-ux/utu-media › tales/w11/ · Gemini originals in Dri
 ### K4-01 · Sat 9 Jan · 13:00 · IG + FB · carousel 2
 Files: k4-01-1.jpg, k4-01-2.jpg
 شنو يگول ابنك يريد يصير من يكبر؟ 🚀
-رائد فضاء؟ طبيب؟ مهندس؟ اكتبولنا بالتعليق.
-وخلّي حلمه يبدي من هسه: قصة هو بطلها، باسمه وصورته.
-اطلب من الموقع · الرابط بالبايو
+رائد فضاء؟ طبيب؟ مهندس؟
+
+خلّي حلمه يبدي من هسه: قصة مطبوعة هو بطلها، باسمه وصورته، بالعربي لو بالإنكليزي.
+
+📩 دزّلنا رسالة عالواتساب: 0777 885 4632
+🌐 أو زور موقعنا: https://tales.utulab.net
+
 #أوتو_للحكايات #قصص_أطفال #كتاب_باسم_طفلك
 
 ### K4-03 · Sun 10 Jan · 13:00 · IG + FB · carousel 3
 Files: k4-03-1.jpg, k4-03-2.jpg, k4-03-3.jpg
-عشر دقايق شاشة… لو عشر دقايق قصة هو بطلها؟ 📖
-عادة صغيرة: خلّوا كتابه جنب فراشه، وكل ليلة صفحتين سوا.
-قصة باسمه وصورته، تقرونها إنتو وياه.
-اطلب من الموقع · الرابط بالبايو
+طفلكم ما يترك التابلت قبل النوم؟ 📱
+عشر دقايق شاشة… لو عشر دقايق قصة هو بطلها؟
+
+قصة باسمه وصورته، تخلّونها جنب فراشه وتقرون منها صفحتين سوا كل ليلة.
+
+📩 دزّلنا رسالة عالواتساب: 0777 885 4632
+🌐 أو زور موقعنا: https://tales.utulab.net
+
 #أوتو_للحكايات #قصص_قبل_النوم #كتاب_باسم_طفلك
 
 ### K4-05 · Mon 11 Jan · 13:00 · NOT MADE
@@ -37,34 +46,49 @@ Needs a real photo (parent's written consent) of a child with a clear detail (mi
 
 ### K4-07 · Tue 12 Jan · 13:00 · IG + FB · carousel 3
 Files: k4-07-1.jpg, k4-07-2.jpg, k4-07-3.jpg
-عيد ميلاده الجاي… شنو يفتح؟ 🎂
-هدية ينفتح مرة، وينقرا كل سنة: قصة هو بطلها، باسمه وصورته، وإهداؤكم إله بآخرها.
-مو بس الأهل… الخالة والعمة والجدو هم يگدرون يهدونها.
-اطلب من الموقع · الرابط بالبايو
+محتارين شنو تهدون بعيد ميلاده الجاي؟ 🎂
+الأهل، الخالة، العمة، الجدو… كلكم تدورون هدية تبقى.
+
+قصة هو بطلها، باسمه وصورته، وإهداؤكم إله بآخرها: هدية ينفتح مرة وينقرا كل سنة.
+
+📩 دزّلنا رسالة عالواتساب: 0777 885 4632
+🌐 أو زور موقعنا: https://tales.utulab.net
+
 #أوتو_للحكايات #هدية_عيد_ميلاد #كتاب_باسم_طفلك
 
 ### K4-09 · Wed 13 Jan · 13:00 · IG + FB · carousel 2
 Files: k4-09-1.jpg, k4-09-2.jpg
 ابنك ما يفوّت مباراة؟ ⚽
-گولولنا: منو اللاعب اللي يقلّده؟
-وخلّي يصير البطل بقصته هو، باسمه وصورته.
-اطلب من الموقع · الرابط بالبايو
+ويقلّد لاعبه المفضل بكل حركة؟
+
+خلّي يصير هو البطل بقصته، باسمه وصورته، ويقراها كل ما يشتاق للطوبة.
+
+📩 دزّلنا رسالة عالواتساب: 0777 885 4632
+🌐 أو زور موقعنا: https://tales.utulab.net
+
 #أوتو_للحكايات #قصص_أطفال #كرة_القدم
 
 ### K4-11 · Thu 14 Jan · 13:00 · IG + FB · carousel 2
 Files: k4-11-1.jpg, k4-11-2.jpg
-أخوان… وكل واحد يگول أني البطل 😂
-الحل؟ قصة تكفي للاثنين، كل واحد باسمه وصورته.
-منو عنده هالمشكلة بالبيت؟ تاگوا أم الأبطال.
-اطلب من الموقع · الرابط بالبايو
+عندكم أخوان وكل واحد يگول أني البطل؟ 😂
+
+الحل: قصة تكفي للاثنين، كل واحد باسمه وصورته، وما أحد يزعل.
+
+📩 دزّلنا رسالة عالواتساب: 0777 885 4632
+🌐 أو زور موقعنا: https://tales.utulab.net
+
 #أوتو_للحكايات #إخوان #كتاب_باسم_طفلك
 
 ### K4-13 · Fri 15 Jan · 13:00 · IG + FB · carousel 2
 Files: k4-13-1.jpg, k4-13-2.jpg
 بنتج تغني قدّام المراية؟ 🎤
-شنو الأغنية اللي ما تبطّل تغنيها؟ اكتبولنا.
-وخلّيها نجمة قصتها هي، باسمها وصورتها.
-اطلب من الموقع · الرابط بالبايو
+وتحلم تصير نجمة؟
+
+خلّيها نجمة قصتها هي، باسمها وصورتها، بكتاب مطبوع تحتفظ بيه.
+
+📩 دزّلنا رسالة عالواتساب: 0777 885 4632
+🌐 أو زور موقعنا: https://tales.utulab.net
+
 #أوتو_للحكايات #قصص_بنات #كتاب_باسم_طفلك
 
 ## Reels
@@ -77,18 +101,21 @@ Gemini video prompts (gemini.google.com, video, 9:16, one clip each). Add to eve
 1. (8 s) "Night. Noor, a 9-year-old Iraqi girl with a long black braid tied with an orange bow, in pajamas, lies in bed and slowly pulls her patterned blanket up to her eyes, staring nervously at a dark half-open doorway. Blue moonlight, deep shadows, slow push-in on her wide eyes."
 2. (8 s) "Her mum, pink hijab and beige dress, sits on the edge of the bed and opens a hardcover picture book on Noor's lap. Golden light and sparkles pour out of the pages and chase the shadows out of the room; Noor's face lights up."
 3. (8 s) "Noor, drawn like the hero of the book, flies on a glowing golden trail over night Baghdad: the Tigris reflecting lights, a lit bridge, palm trees, turquoise domes. Then a slow dissolve to Noor asleep and smiling, the book open on her pillow, a warm lamp glowing."
-Edit: 0–5 s clip 1, 5–10 s clip 2, 10–14 s clip 3, 14–16 s end card (sample covers + «اطلب من الموقع · الرابط بالبايو»).
+Edit: 0–5 s clip 1, 5–10 s clip 2, 10–14 s clip 3, 14–16 s end card (sample covers + «دزّلنا رسالة عالواتساب أو زور موقعنا» + tales.utulab.net).
 Voice lines (ElevenLabs «Arafat Almnshid», Eleven v4, one clip each):
 1. 0.0 s [whispers] يخاف من الظلمة؟
 2. 5.0 s [warmly] بس بالقصة…
 3. 10.0 s [excited] هو البطل اللي يضوّي الليل!
 4. 12.5 s [softly] ويقراها ويّاكم كل ليلة.
-5. 14.2 s [warmly] اطلب من الموقع، الرابط بالبايو.
+5. 14.2 s [warmly] دزّلنا رسالة عالواتساب، أو زور موقعنا.
 Caption:
-يخاف من الظلمة؟ 🌙
-بالقصة هو البطل اللي يضوّي الليل، ويقراها ويّاكم كل ليلة قبل النوم.
-قصة باسمه وصورته.
-اطلب من الموقع · الرابط بالبايو
+طفلكم يخاف من الظلمة وقت النوم؟ 🌙
+
+بقصته هو البطل اللي يضوّي الليل: قصة باسمه وصورته، تقرونها وياه كل ليلة قبل النوم.
+
+📩 دزّلنا رسالة عالواتساب: 0777 885 4632
+🌐 أو زور موقعنا: https://tales.utulab.net
+
 #أوتو_للحكايات #قصص_قبل_النوم #كتاب_باسم_طفلك
 
 ### K4-08 · Tue 12 Jan · 19:30 (experiment A) · NOT MADE: needs the real first-look reaction
@@ -106,8 +133,14 @@ Voice lines:
 4. 9.4 s [laughs] لگيتوه؟
 5. 11.6 s [excited] اكتبوا بالتعليقات وين شفتوه!
 Caption:
-نور هنا… بس أوتو وين؟ 👀
-دوّروا عليه بالسوگ واكتبوا بالتعليقات وين شفتوه! أوتو يرد على أول واحد يلگاه ☀️
+تحبون الألغاز ويّا أطفالكم؟ 👀
+نور هنا بالسوگ… بس أوتو وين؟
+
+دوّروا عليه سوا واكتبوا بالتعليقات وين شفتوه! أوتو يرد على أول واحد يلگاه ☀️
+
+📩 دزّلنا رسالة عالواتساب: 0777 885 4632
+🌐 أو زور موقعنا: https://tales.utulab.net
+
 #أوتو_للحكايات #بغداد #لعبة_للأطفال
 Comment replies: reply as Utu to the first correct answers only («لگيتني! ☀️»), no links in replies.
 
