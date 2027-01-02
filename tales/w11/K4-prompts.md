@@ -1,7 +1,7 @@
 # Prompts · UTU Tales · K4 (week 9–15 Jan 2027)
 
 Tool: Gemini via Make scenario 8868760 (run 2 Jan 2027). 13 images: 11 × gemini-3.1-flash-lite-image, 2 × gemini-nano-banana-2.1 (K4-06-3 hero, K4-10 market). Originals: Drive › AI gen (utu-tales-K4-*.jpg). Finished files: GitHub utu-media/tales/w11 and the Children's Books creatives folder. Captions: tales/w11/K4-captions.md.
-All images are 3D storybook style, no text inside; headlines typeset on top (Baloo Bhaijaan 2). Every post carries the AI label.
+All images are 3D storybook style, no text inside; headlines typeset on top (Baloo Bhaijaan 2). No «AI-generated» text on any post (Wissam, 2 Jan).
 
 | Post | File | Model · ratio | Prompt |
 |---|---|---|---|
